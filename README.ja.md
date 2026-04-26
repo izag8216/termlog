@@ -1,5 +1,3 @@
-[![header](https://capsule-render.vercel.app/api?type=rect&height=200&fontSize=60&width=800&desc=Terminal%20Session%20Recorder%20%2B%20Full-Text%20Search&descAlignY=62&fontAlignY=42&color=1a1a2e:16213e&textColor=ffffff&section=header)](https://github.com/izag8216/termlog)
-
 <img src="docs/header.svg" alt="termlog ターミナルセッションレコーダー" width="800"/>
 
 # termlog
