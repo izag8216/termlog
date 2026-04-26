@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termlog"
+version = "0.1.0"
+description = "Terminal session recorder with full-text search"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "izag8216"}]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Terminals",
+]
+dependencies = []
+
+[project.scripts]
+termlog = "termlog:main"
+
+[project.urls]
+Homepage = "https://github.com/izag8216/termlog"
+Documentation = "https://github.com/izag8216/termlog#readme"
+Repository = "https://github.com/izag8216/termlog"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+termlog = ["py.typed"]
